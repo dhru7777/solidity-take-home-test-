@@ -94,4 +94,4 @@ npm run deploy
 
 ## Submission
 
-Loom video walkthrough: *(link to be added)*
+Loom video walkthrough: *([link](https://www.loom.com/share/32e3c5570bde4ca7960a8ed4cce943fb))*
